@@ -1,100 +1,33 @@
-# Hassan Alzoaby, PhD — Engineering & Research Portfolio
+# Hassan Alzoaby, PhD
 
-Geo-Environmental & Geotechnical Engineer | Numerical Modeling | Environmental Remediation | Python & Engineering Automation
+**Geo-environmental and geotechnical engineering** · PFAS remediation · Foundation design · Python
 
-Welcome to my engineering and research portfolio. This repository highlights selected academic research, engineering projects, technical presentations, publications, awards, and computational tools developed throughout my graduate research and professional engineering work.
+[Code](code/) · [Engineering projects](projects/) · [Research and awards](research/) · [Presentations](presentations/) · [Résumé](resume/)
 
-## About Me
+I study how contaminants move through soil and how soil supports structures. My work connects laboratory tests and field observations with numerical models that guide remediation and foundation design.
 
-I am a geo-environmental and geotechnical engineer with experience spanning subsurface characterization, foundation and settlement analysis, numerical modeling, environmental remediation, engineering data analysis, and Python-based automation.
+## Can modified clay limit PFAS migration?
 
-My work combines engineering judgment with computational tools to solve complex geotechnical and environmental problems, communicate results clearly, and improve technical workflows.
+As lead graduate researcher on a [DoD ESTCP field demonstration](projects/), I coordinated laboratory testing, modeling and field activities with consultants and contractors. We compared jet grouting and conventional soil mixing as ways to isolate PFAS in the source zone.
 
-## Featured Research & Academic Work
+[Doctoral dissertation at UT Austin](https://repositories.lib.utexas.edu/items/f6d64573-1f5b-410b-aa47-1b31b27d9cb4) · [Technical presentations](presentations/)
 
-### Master's Thesis — Lebanese American University
-[View official thesis record](https://laur.lau.edu.lb:8443/xmlui/handle/10725/13742)
+## Reading a soil column test in Python
 
-### PhD Dissertation — The University of Texas at Austin
-[View official dissertation record](https://repositories.lib.utexas.edu/items/f6d64573-1f5b-410b-aa47-1b31b27d9cb4)
+How much water passes through a column before the outlet reaches half the inlet concentration? How long does release continue during flushing? These two examples use synthetic data to illustrate how I fit and interpret concentration curves.
 
-### Journal Publication
-**Implementation of the Discrete Area Method and Its Impact on the Steel Reinforcement of Large Mat Foundations**  
-Hassan Alzoaby, Gaby Saad, and Grace Abou-Jaoude  
-*Innovative Infrastructure Solutions*, 2025, 10:131  
-DOI: 10.1007/s41062-025-01926-x
+[![Synthetic injection and flushing curves with fitted models](code/column_models.png)](code/)
 
-[View journal article on Springer](https://link.springer.com/article/10.1007/s41062-025-01926-x)
+[Run the examples](code/) · [Read the Python source](code/column_models.py) · [Review the tests](code/test_column_models.py)
 
-### Conference Publication
-**The Effect of the Variation of the Modulus of Subgrade Reaction on the Design of Large Shallow Foundations**  
-Grace Abou-Jaoude and Hassan Alzoaby  
-20th International Conference on Soil Mechanics and Geotechnical Engineering, Sydney
+## How does soil stiffness affect mat reinforcement?
 
-[View publication through ISSMGE](https://www.issmge.org/publications/publication/the-effect-of-the-variation-of-the-modulus-of-subgrade-reaction-on-the-design-of-large-shallow-foundations)
+In my master's research, I compared uniform soil support with a model that allows stiffness to vary across a mat foundation. I examined how that choice changes bending moments and the steel required at the top and bottom of the mat.
 
-### Awards & Recognition
+[2025 journal article](https://doi.org/10.1007/s41062-025-01926-x) · [Master's thesis and conference paper](research/)
 
-**2023 Roy Olson Award — The University of Texas at Austin**  
-Awarded for outstanding performance and community contribution in geotechnical engineering.
+## Background
 
-[View UT Austin award page](https://sites.utexas.edu/geotech/olson-award/)
+I earned my PhD at The University of Texas at Austin and my MS and BE at Lebanese American University. In 2023, I received UT Austin’s [Roy Olson Award](https://sites.utexas.edu/geotech/olson-award/) for performance and community contribution in geotechnical engineering.
 
-**Tunneling Conference Award / Recognition**  
-[View external record](https://openurl.ebsco.com/EPDB%3Agcd%3A3%3A16032515/detailv2?sid=ebsco%3Aplink%3Acrawler-gcd&id=ebsco%3Agcd%3A162457199&crl=c&jrnl=00265187&link_origin=scholar.google.com)
-
-[View full Research, Publications & Awards section](research/README.md)
-
-## Engineering Projects
-
-Selected work in:
-- Geotechnical engineering
-- Geo-environmental engineering
-- PFAS remediation
-- Settlement and foundation analysis
-- CPT interpretation
-- PLAXIS numerical modeling
-
-[View Engineering Projects](projects/README.md)
-
-## Presentations
-
-Selected technical and research presentations, including links to presentation files hosted externally when appropriate. Box links can be used for presentations that are cleared for external sharing, while unpublished or restricted material can be listed as **Available upon request**.
-
-[View Presentations](presentations/README.md)
-
-## Code & Engineering Automation
-
-Selected Python scripts and computational workflows for:
-- Engineering data processing
-- Numerical analysis
-- Parametric studies
-- Visualization
-- CAD and geometry validation
-- Geotechnical workflow automation
-
-[View Code Projects](code/README.md)
-
-## Resume / CV
-
-A current resume and curriculum vitae will be added here.
-
-[View Resume & CV](resume/README.md)
-
-## Technical Skills
-
-**Engineering:** Geotechnical Engineering, Geo-Environmental Engineering, Foundation Engineering, Settlement Analysis, CPT/SPT Interpretation, Soil Characterization, Environmental Remediation
-
-**Numerical Modeling:** PLAXIS 2D/3D, Settle3, finite-element analysis, constitutive modeling
-
-**Programming & Data:** Python, NumPy, pandas, SciPy, Matplotlib, engineering data analysis and automation
-
-**CAD:** AutoCAD, Fusion 360, FreeCAD
-
-## Contact
-
-Professional contact information and selected profile links will be added here.
-
----
-
-> Some project information may be summarized to protect confidential, proprietary, sponsor-restricted, or unpublished material.
+[Experience and technical skills](resume/) · [GitHub profile](https://github.com/halzoaby)

@@ -24,10 +24,10 @@ My doctoral research investigated PFAS transport and remediation in contaminated
 
 ### Implementation of the Discrete Area Method and Its Impact on the Steel Reinforcement of Large Mat Foundations
 
-**Authors:** Hassan Alzoaby, Gaby Saad, and Grace Abou-Jaoude  
-**Journal:** Innovative Infrastructure Solutions  
-**Published:** 08 March 2025  
-**Volume / Article:** 10, 131  
+**Authors:** Hassan Alzoaby, Gaby Saad, and Grace Abou-Jaoude<br>
+**Journal:** Innovative Infrastructure Solutions<br>
+**Published:** 08 March 2025<br>
+**Volume / Article:** 10, 131<br>
 **DOI:** 10.1007/s41062-025-01926-x
 
 This study evaluates how the spatial distribution of the modulus of subgrade reaction affects the structural design of large mat foundations. Instead of representing the supporting soil with one constant Winkler spring stiffness, the work implements the iterative Discrete Area Method to capture variable foundation support across the mat. The approach was validated using finite-element analysis and compared with conventional constant-stiffness modeling. The results show that accounting for spatially variable soil stiffness can materially change the distribution of bending demands and steel reinforcement, leading to a more rational and optimized foundation design.
@@ -42,9 +42,9 @@ My contribution included development of the engineering analysis, interpretation
 
 ### The Effect of the Variation of the Modulus of Subgrade Reaction on the Design of Large Shallow Foundations
 
-**Authors:** Grace Abou-Jaoude and Hassan Alzoaby  
-**Conference:** 20th International Conference on Soil Mechanics and Geotechnical Engineering  
-**Location:** Sydney  
+**Authors:** Grace Abou-Jaoude and Hassan Alzoaby<br>
+**Conference:** 20th International Conference on Soil Mechanics and Geotechnical Engineering<br>
+**Location:** Sydney<br>
 **Theme:** TC103
 
 This work investigates the effect of using spatially variable rather than uniform modulus-of-subgrade-reaction values in large shallow foundation design. A semi-coupled soil-structure interaction workflow was used to iteratively exchange foundation pressures and soil stiffness between geotechnical and structural analyses. Parametric studies demonstrated that preserving the actual spatial variability of foundation support can significantly affect predicted structural response and required steel reinforcement. The work highlights the importance of better geotechnical-structural integration in mat foundation design.
@@ -63,14 +63,6 @@ This recognition reflects both technical achievement and sustained involvement i
 
 [View UT Austin award page](https://sites.utexas.edu/geotech/olson-award/)
 
-### Tunneling Conference Award / Recognition
-
-Recognition associated with conference work in tunneling and underground construction. This entry will be expanded with the exact award title, event name, and project description once the external record metadata are confirmed.
-
-[View external EBSCO record](https://openurl.ebsco.com/EPDB%3Agcd%3A3%3A16032515/detailv2?sid=ebsco%3Aplink%3Acrawler-gcd&id=ebsco%3Agcd%3A162457199&crl=c&jrnl=00265187&link_origin=scholar.google.com)
-
----
-
 ## Research Themes
 
 Across these projects, my work has focused on:
@@ -85,10 +77,4 @@ Across these projects, my work has focused on:
 
 ---
 
-## Next Additions
-
-- Additional peer-reviewed publications
-- Conference papers and posters
-- Research presentations
-- Associated public code and datasets
-- Project figures and technical visualizations
+[Portfolio](../) · [Résumé](../resume/)
