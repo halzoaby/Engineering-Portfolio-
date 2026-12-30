@@ -2,6 +2,15 @@
 
 This section highlights selected engineering and research projects, with emphasis on my technical role, project responsibilities, engineering decisions, and the tools used to deliver the work.
 
+## Computational projects with synthetic data
+
+| Project | What the example does |
+| --- | --- |
+| [PLAXIS 3D load preparation](../code/plaxis/) | Converts radial pressure into a force-preserving annular load schedule. |
+| [Settlement analysis](../code/settlement/) | Identifies the soil layers contributing most to immediate settlement. |
+| [PFAS transport](../code/pfas/) | Compares equilibrium and two-site flushing with a mass balance. |
+| [Parametric CAD](../code/cad/) | Generates an editable DXF of two tank foundations and their support zones. |
+
 ## Featured Project
 
 ### DoD ESTCP PFAS Source-Zone Remediation Demonstration

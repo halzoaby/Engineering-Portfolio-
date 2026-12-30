@@ -6,6 +6,19 @@
 
 I study how contaminants move through soil and how soil supports structures. My work connects laboratory tests and field observations with numerical models that guide remediation and foundation design.
 
+## Engineering examples in Python
+
+[![Synthetic pressure, settlement, transport and tank geometry examples](code/gallery.png)](code/)
+
+| Project | What the example does |
+| --- | --- |
+| [PLAXIS 3D load preparation](code/plaxis/) | Converts radial pressure into a force-preserving annular load schedule. |
+| [Settlement analysis](code/settlement/) | Identifies the soil layers contributing most to immediate settlement. |
+| [PFAS transport](code/pfas/) | Compares equilibrium and two-site flushing with a mass balance. |
+| [Parametric CAD](code/cad/) | Generates an editable DXF of two tank foundations and their support zones. |
+
+The settlement and transport examples adapt existing calculations. The PLAXIS preprocessing and CAD examples are new implementations of my workflows. All four use synthetic inputs for demonstration.
+
 ## Can modified clay limit PFAS migration?
 
 As lead graduate researcher on a [DoD ESTCP field demonstration](projects/), I coordinated laboratory testing, modeling and field activities with consultants and contractors. We compared jet grouting and conventional soil mixing as ways to isolate PFAS in the source zone.
