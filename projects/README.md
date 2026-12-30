@@ -6,7 +6,7 @@ This section highlights selected engineering and research projects, with emphasi
 
 | Project | What the example does |
 | --- | --- |
-| [PLAXIS 3D load preparation](../code/plaxis/) | Converts radial pressure into a force-preserving annular load schedule. |
+| [PLAXIS 3D automation](../code/plaxis/) | Scripts model creation, staged analysis and settlement export. Tested offline only. |
 | [Settlement analysis](../code/settlement/) | Identifies the soil layers contributing most to immediate settlement. |
 | [PFAS transport](../code/pfas/) | Compares equilibrium and two-site flushing with a mass balance. |
 | [Parametric CAD](../code/cad/) | Generates an editable DXF of two tank foundations and their support zones. |

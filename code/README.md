@@ -4,12 +4,12 @@
 
 | Project | What the example does |
 | --- | --- |
-| [PLAXIS 3D load preparation](plaxis/) | Converts radial pressure into a force-preserving annular load schedule. |
+| [PLAXIS 3D automation](plaxis/) | Scripts model creation, staged analysis and settlement export. Tested offline only. |
 | [Settlement analysis](settlement/) | Identifies the soil layers contributing most to immediate settlement. |
 | [PFAS transport](pfas/) | Compares equilibrium and two-site flushing with a mass balance. |
 | [Parametric CAD](cad/) | Generates an editable DXF of two tank foundations and their support zones. |
 
-The settlement and transport examples adapt existing calculations. The PLAXIS preprocessing and CAD examples are new implementations of my workflows. All four use synthetic inputs for demonstration.
+The settlement and transport examples adapt existing calculations. The PLAXIS automation and CAD examples are new implementations of my workflows. All four use synthetic inputs for demonstration.
 
 ### Run the projects
 
